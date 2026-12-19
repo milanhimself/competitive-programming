@@ -1,0 +1,7 @@
+*.exe
+*.o
+build/
+window
+shell
+raspberries
+.idea/
